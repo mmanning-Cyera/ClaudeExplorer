@@ -1,6 +1,6 @@
 # Questions
 
-Ask these five in one message, after reading what you can see. Open with a short summary of what you found, then the questions, each with a default. If the person does not answer, use the defaults and say so.
+Ask these five in one message, after reading what you can see, then wait for the reply. Open with a short summary of what you found, then the questions, each with a default. If the person does not answer, use the defaults and say so.
 
 1. **Which Claude do you use?** Web app, Claude Code, desktop app, or more than one. Default: what this session shows.
    - Sets where to look first and what cannot be seen from here.
@@ -17,5 +17,5 @@ Ask once: "What looks wrong or missing?" This is a review step, not a sixth ques
 
 ## Rules
 - Never ask something you can find out by looking.
-- Never block on an answer.
+- Wait for the answer. Use the defaults only if the person says so, or nobody can reply.
 - Do not ask for credentials, customer data or message content.
