@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "title": "Setup explorer",
+    "eyebrow": "Example Co · Team Operations · as at 1 Jan 2026, 09:00",
+    "lang": "en-GB",
+    "accent": "#8b5cf6",
+    "accentName": "purple",
+    "intro": "Click a card to trace its whole flow in <span class=\"pick\">purple</span>. Click it again or press Esc to clear.",
+    "description": "Interactive flow map of an example Claude workspace: sources, scheduled tasks, agents and outputs, joined by animated arrows.",
+    "referenceLabel": "Reference · not part of the data flow",
+    "note": "Example data only. Every name here is fictional. States are from a check on 1 Jan.",
+    "narrowNote": "On a narrow screen the arrows are hidden. Widen the window to see the connections."
+  },
+  "columns": [
+    [
+      {
+        "id": "p-src", "title": "Sources",
+        "summaryTags": [["neu", "4 connectors"]],
+        "items": [
+          {"card": {"id": "src-cal", "icon": "cal", "title": "Calendar", "sub": "Connector, read only", "tag": ["neu", "2 tasks"],
+            "body": [{"p": "Your diary. The main feed for the morning task."}, {"ul": ["Read by the morning task", "Also read by the Daily Brief agent"]}]}},
+          {"card": {"id": "src-mail", "icon": "mail", "title": "Email", "sub": "Connector, two-way", "tag": ["neu", "2 users"],
+            "body": [{"ul": ["Inbox Sorter reads it and writes labels and drafts back", "Daily Brief reads it"]}]}},
+          {"card": {"id": "src-crm", "icon": "db", "title": "Data warehouse", "sub": "Connector, read only", "tag": ["neu", "2 tasks"],
+            "body": [{"p": "Account and pipeline data."}, {"ul": ["Morning task reads open deals", "Evening task reads usage"]}]}},
+          {"card": {"id": "src-wiki", "icon": "note", "title": "Team wiki", "sub": "Connector, read only", "tag": ["neu", "1 task"],
+            "body": [{"ul": ["Evening task reads meeting notes"]}]}}
+        ]
+      }
+    ],
+    [
+      {
+        "id": "p-tasks", "title": "Scheduled tasks", "sub": "Claude cloud · 2 · all passing", "subOnlyWhenOpen": true,
+        "summaryTags": [["ok", "2 passing"]],
+        "items": [
+          {"card": {"id": "task-morning", "icon": "clock", "title": "07:00 Morning sync", "sub": "Daily", "tag": ["ok", "Active"],
+            "body": [{"p": "Calendar and warehouse in. Dashboard rows out."}, {"meta": "Page: Today tab · Usage 5/5"}, {"chips": [["neu", "Created by you"]]}]}},
+          {"card": {"id": "task-evening", "icon": "clock", "title": "18:00 Evening summary", "sub": "Weekdays", "tag": ["warn", "Watch"],
+            "body": [{"p": "Wiki notes and usage data in. Summaries out."}, {"meta": "Page: Summaries tab · Usage 3/5, new this week"}, {"chips": [["neu", "Created by you"]]}]}},
+          {"note": "Each run is a fresh session with no memory or folder access."}
+        ]
+      },
+      {
+        "id": "p-agents", "title": "Agents", "sub": "2",
+        "summaryTags": [["ok", "1 active"], ["bad", "1 idle"]],
+        "items": [
+          {"card": {"id": "agent-inbox", "icon": "bot", "title": "Inbox Sorter", "sub": "Local agent · every 30 min", "tag": ["ok", "Active"],
+            "body": [{"p": "Sorts mail into labels and drafts replies. Never sends."}, {"meta": "Usage 5/5"}, {"chips": [["neu", "Created by you"]]}]}},
+          {"card": {"id": "agent-brief", "icon": "bot", "title": "Daily Brief", "sub": "Hosted agent · daily", "tag": ["bad", "Idle"],
+            "body": [{"p": "Builds a morning brief from calendar and email. 0 runs in 7 days."}, {"meta": "Usage 1/5"}, {"chips": [["neu", "Created by you"]]}]}}
+        ]
+      },
+      {
+        "id": "p-you", "title": "You",
+        "summaryTags": [["neu", "Claude app"]],
+        "items": [
+          {"card": {"id": "chat", "icon": "chat", "title": "Claude app", "sub": "Chat", "tag": ["neu", "4 connectors"],
+            "body": [{"p": "Where you design and fix things."}]}}
+        ]
+      }
+    ],
+    [
+      {
+        "id": "p-hub", "title": "Team Dashboard", "sub": "the hub",
+        "summaryTags": [["neu", "3 data stores"]],
+        "items": [
+          {"card": {"id": "hub", "icon": "page", "title": "Team Dashboard", "sub": "Hosted page · shared with 5", "tag": ["neu", "Hub"],
+            "body": [
+              {"p": "The page your team opens every day."},
+              {"meta": "Tabs: Today, Summaries, Accounts"},
+              {"tree": [
+                {"icon": "table", "title": "today_rows", "sub": "Fed by 07:00"},
+                {"icon": "table", "title": "accounts", "sub": "Fed by 07:00 and 18:00"},
+                {"icon": "note", "title": "summaries.json", "sub": "Fed by 18:00"}
+              ]}
+            ]}}
+        ]
+      },
+      {
+        "id": "p-out", "title": "Other outputs",
+        "summaryTags": [["neu", "3 items"], ["bad", "1 stale"]],
+        "items": [
+          {"card": {"id": "out-pages", "icon": "page", "title": "Other pages", "sub": "6 pages you own", "tag": ["neu", "6"],
+            "body": [{"ul": ["<b>Active:</b> 2", "<b>Quiet for 90 days:</b> 4"]}]}},
+          {"card": {"id": "out-drafts", "icon": "mail", "title": "Email labels and drafts", "sub": "Sorter output", "tag": ["neu", "You send"],
+            "body": [{"p": "You review and send. Nothing goes out without you."}]}},
+          {"card": {"id": "out-folder", "icon": "folder", "title": "Local folder and memory", "sub": "40 MB", "tag": ["bad", "Stale"],
+            "body": [{"ul": ["Memory file last refreshed 60 days ago", "Two unused skill files"]}]}}
+        ]
+      }
+    ]
+  ],
+  "reference": [
+    {
+      "title": "Connectors and plugins", "sub": "4 live", "subOnlyWhenOpen": true,
+      "summaryTags": [["neu", "4 live"], ["warn", "1 incomplete"]],
+      "items": [
+        {"card": {"icon": "plug", "title": "In use", "sub": "Three connectors", "tag": ["ok", "Active"], "body": [{"p": "Calendar, email, data warehouse."}]}},
+        {"card": {"icon": "plug", "title": "Half set up", "sub": "One connector", "tag": ["warn", "Incomplete"], "body": [{"p": "Sign-in not finished. Nothing reads from it."}]}}
+      ]
+    },
+    {
+      "title": "Use Claude better", "sub": "4 of 10",
+      "summaryTags": [["ok", "1 active"], ["bad", "1 idle"]],
+      "items": [
+        {"card": {"icon": "star", "title": "Refresh memory weekly", "sub": "10 min", "tag": ["bad", "Idle"], "body": [{"p": "Usage 1/5."}]}},
+        {"card": {"icon": "star", "title": "Name every artifact", "sub": "Habit", "tag": ["ok", "Active"], "body": [{"p": "Usage 3/5."}]}}
+      ]
+    },
+    {
+      "title": "Clean-out", "sub": "1 Jan",
+      "summaryTags": [["neu", "2 items"], ["bad", "1 open"]],
+      "items": [
+        {"card": {"icon": "broom", "title": "Done", "sub": "Cannot be undone", "tag": ["ok", "Cleared"], "body": [{"p": "Old drafts and duplicate files."}]}},
+        {"card": {"icon": "broom", "title": "Still open", "sub": "One item", "tag": ["bad", "Open"], "body": [{"ul": ["Decide on the half-set-up connector"]}]}}
+      ]
+    }
+  ],
+  "edges": [
+    ["src-cal", "task-morning"],
+    ["src-crm", "task-morning"],
+    ["src-crm", "task-evening"],
+    ["src-wiki", "task-evening"],
+    ["src-cal", "agent-brief"],
+    ["src-mail", "agent-inbox", "bi"],
+    ["src-mail", "agent-brief"],
+    ["task-morning", "hub"],
+    ["task-evening", "hub"],
+    ["agent-inbox", "out-drafts"],
+    ["agent-brief", "out-pages"],
+    ["chat", "hub"],
+    ["chat", "out-folder"]
+  ]
+}
