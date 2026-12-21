@@ -9,7 +9,7 @@ Ask these five in one message, after reading what you can see. Open with a short
 3. **What do your tasks and agents update?** Pages, files, artifacts, spreadsheets, messages. Default: only outputs you can see in a tool or folder.
    - The wires depend on this answer.
 4. **Who will see the page?** Just you, your team, or the company. Default: just you.
-   - Just you: keep detail. Team or company: drop names of people and anything sensitive, and warn before hosting.
+   - Just you: keep detail, and publish private to you. Team or company: drop names of people and anything sensitive, and confirm before sharing (`docs/PUBLISH.md`).
 5. **Title and accent colour?** Default: "My Claude setup" and `#8b5cf6`. Skippable.
 
 ## After the build

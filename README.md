@@ -8,7 +8,7 @@ The kit contains no one's data. Claude discovers your setup, builds your page an
 1. Open Claude Code in an empty folder.
 2. Paste the prompt in [PROMPT.md](PROMPT.md).
 3. Answer the five questions it asks (defaults are fine).
-4. Open `dist/index.html`.
+4. Open `dist/index.html`, or let Claude publish it to AI Studio (`docs/PUBLISH.md`).
 
 The prompt downloads this kit once. After that everything runs locally and nothing is sent back.
 

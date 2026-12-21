@@ -13,7 +13,8 @@ The page must describe this person's setup, not anyone else's. `data/example.jso
 5. **Build.** `python3 build.py private/setup.json -o dist/index.html`. Fix every warning.
 6. **Check.** `python3 tools/check_layout.py dist/index.html` if Playwright is installed (it is optional). Otherwise open the page and confirm it loads, wires draw at wide widths, and clicking a card highlights its path.
 7. **Show and review.** Tell them where the page is. Then ask once: "What looks wrong or missing?" Fix what they say and rebuild.
-8. **Offer, do not do.** Offer hosting (`docs/hosting.md`) and a refresh task (`docs/refresh.md`). Do neither unless asked.
+8. **Publish.** If the person wants it on AI Studio (Cyera Pages), follow `docs/PUBLISH.md`. Ask first if their answer to question 4 did not say. Never publish without a yes.
+9. **Offer, do not do.** Offer other hosting (`docs/hosting.md`) and a refresh task (`docs/refresh.md`). Do neither unless asked.
 
 ## Privacy rules
 - `private/` and `dist/` are git-ignored. The data file and the built page stay on this machine.
@@ -31,12 +32,12 @@ The page must describe this person's setup, not anyone else's. `data/example.jso
 - `template/index.template.html`: layout, styles, renderer, behaviour. No content.
 - `build.py`: embeds a data file into the template. Standard library only.
 - `data/example.json`: fictional format example.
-- `docs/QUESTIONS.md`, `DISCOVER.md`, `SCORING.md`, `SPEC.md`, `DECISIONS.md`, `data-format.md`, `hosting.md`, `refresh.md`.
+- `docs/QUESTIONS.md`, `DISCOVER.md`, `SCORING.md`, `SPEC.md`, `DECISIONS.md`, `data-format.md`, `hosting.md`, `PUBLISH.md`, `refresh.md`.
 - `skills/setup-explorer/SKILL.md`: the same method as a reusable skill.
 - `tools/check_layout.py`: optional layout smoke test.
 
 ## Changing the template
-- Keep it generic: no names, partners, URLs or company text in `template/` or `data/example.json`. Content belongs in data.
+- Keep it generic: no names, partners, URLs or company text in `template/` or `data/example.json`. Content belongs in data. Company-specific hosting text lives only in `docs/PUBLISH.md`.
 - Keep wires left to right only.
 - After a change, `python3 build.py data/example.json -o dist/example.html` must finish with no warnings and the layout check must pass.
 

@@ -7,7 +7,7 @@
 | Open the file | Just you | Double-click `dist/index.html`. Shows a snapshot. |
 | Local server | Editing the template or data | `python3 -m http.server` in the repo, then open `template/index.template.html`. With no embedded data it loads `data/example.json`. |
 | Private page or artifact in your Claude app | Day-to-day use with a refresh task | Private by default. |
-| Your company's internal page host | Sharing with named colleagues | Choose who can open it. Keep it behind sign-in. |
+| AI Studio (Cyera Pages), see [PUBLISH.md](PUBLISH.md) | Sharing with named colleagues | Choose who can open it. Keep it behind sign-in. |
 | Public hosting | Not recommended | The page describes your internal tools and automations. |
 
 ## Before you share
