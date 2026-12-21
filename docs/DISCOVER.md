@@ -10,6 +10,8 @@ Different surfaces see different things. Check the tools you actually have; do n
 | Claude Code | Local config and settings, skills, plugins, agents, project and memory files, folders, MCP servers, hooks, local scheduled jobs | Cloud scheduled tasks, hosted pages and artifacts, chat history, Projects in the web app |
 | Claude web or desktop app | Connectors, scheduled tasks, artifacts, folders the app is linked to, skills | Chat content, Projects, anything on another machine |
 
+**AI Studio (Cyera Pages).** If the AI Studio connector is present, it is a source in its own right. Read only: list the person's agents (with their 7-day run counts) and their pages. Use `search_tools` to find the exact tool names. Never run an agent, create anything or read page content while discovering.
+
 If a tool exists that lists a thing (for example a list of scheduled tasks, connectors or pages), use it. If none does, the thing is "not visible to me".
 
 ## 2. Inventory

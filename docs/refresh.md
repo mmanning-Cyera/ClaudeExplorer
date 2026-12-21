@@ -25,6 +25,7 @@ Rules: read only on tasks, agents and connectors. Write only the one edit to thi
 ```
 
 ## Notes
+- On AI Studio, the task updates the same page with `update_page_html` after rebuilding. It never creates a second page.
 - Two hours is a sensible interval. Hourly rarely adds value.
 - A scheduled session may not have every tool. Test the task once by hand and read its summary before you trust it.
 - The task edits only the hosted copy. Rebuild from your data file to reset it, and update the data file if you want the two to match.

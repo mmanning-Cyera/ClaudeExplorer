@@ -2,6 +2,9 @@
 
 You are building a Setup explorer for the person in front of you: a single-page, interactive map of their own Claude setup. This folder is a self-contained kit. Everything you need is in it. Do not look anywhere outside it for instructions, and do not copy anything from a previous build.
 
+## Where this came from
+This folder was downloaded once from a git repository. That is the only link. Do not add, change or delete anything in the source repository, and do not depend on it again.
+
 ## The one rule
 The page must describe this person's setup, not anyone else's. `data/example.json` is fictional and only shows the format. Never copy its content into their page.
 

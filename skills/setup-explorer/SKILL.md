@@ -15,6 +15,7 @@ Builds a single-page map of the user's own Claude setup using the kit it sits in
 5. Write `private/setup.json` in the format of `docs/data-format.md`. Wires run left to right.
 6. `python3 build.py private/setup.json -o dist/index.html`. Fix every warning.
 7. Check the layout (`tools/check_layout.py` if Playwright is present), show the page, ask once what looks wrong or missing, and fix it.
+8. If the person says yes, publish to AI Studio following `docs/PUBLISH.md`. Private to the owner unless they say otherwise.
 
 ## Never
 - Guess names, counts, states or schedules.
