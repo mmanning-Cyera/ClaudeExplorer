@@ -7,7 +7,7 @@ The kit contains no one's data. Claude finds your setup, builds your page and ke
 ## Quick start
 1. Open Claude Code.
 2. Paste the prompt in [PROMPT.md](PROMPT.md).
-3. Answer the five questions it asks. Defaults are fine.
+3. Review the page. It asks one question at the end: what looks wrong or missing.
 4. Open `dist/index.html`, or say yes when Claude offers to publish it to AI Studio ([docs/PUBLISH.md](docs/PUBLISH.md)).
 
 Needs `git` and Python 3.9 or later. No other packages and no accounts.
@@ -28,7 +28,7 @@ Only what the session can already see. It reads, read only:
 
 ## How it works
 1. Download the kit once.
-2. Claude reads what it can see, then asks five short questions.
+2. Claude reads what it can see and builds with sensible defaults. It does not stop to ask first.
 3. It finds your setup, writes `private/setup.json`, builds the page and checks it.
 4. You review it once: "What looks wrong or missing?"
 
@@ -38,7 +38,7 @@ Only what the session can already see. It reads, read only:
 - `template/index.template.html`: the page, with no content.
 - `build.py`: embeds your data and writes one HTML file. Standard library only.
 - `data/example.json`: fictional example of the data format.
-- `docs/`: questions, discovery method, scoring, spec, decisions, data format, hosting, publish, refresh.
+- `docs/`: defaults, discovery method, scoring, spec, decisions, data format, hosting, publish, refresh.
 - `skills/setup-explorer/SKILL.md`: the method as a reusable skill.
 - `tools/check_layout.py`: optional layout test (needs Playwright).
 

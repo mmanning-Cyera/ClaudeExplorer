@@ -32,7 +32,7 @@ Every card gets one provenance, written in its body:
 Never merge these. A "told by you" card must say so.
 
 ## 4. Not visible to me
-Keep a running list of anything that probably exists but you cannot see: other devices, other accounts, chat-only use, Projects, tasks on another surface. Put it in a reference panel titled "Not visible to me" and report it in your closing message. Ask the person (question 2) and add what they tell you as "told by you".
+Keep a running list of anything that probably exists but you cannot see: other devices, other accounts, chat-only use, Projects, tasks on another surface. Put it in a reference panel titled "Not visible to me" and report it in your closing message. Ask the person in the review question (`docs/DEFAULTS.md`) and add what they tell you as "told by you".
 
 ## 5. Draw the flow
 - Column 1: sources. Column 2: tasks and agents (and "you" if people trigger things). Column 3: pages and outputs.

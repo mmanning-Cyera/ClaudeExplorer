@@ -10,13 +10,13 @@ The page must describe this person's setup, not anyone else's. `data/example.jso
 
 ## Run order
 1. **Read what you can see (silently).** Note which Claude surface you are in and which tools are available: connectors, scheduled tasks, agents, skills, plugins, local files and folders. Do not ask about anything you can find yourself.
-2. **Ask five questions once, then do not stop again.** See `docs/QUESTIONS.md`. Show what you found first, give a default for each, and end with: "Reply go to accept all defaults, or answer any of them." Wait for that one reply. After it, run steps 3 to 6 without asking anything else, and do not request permissions beyond reading list-level data. If no one can reply (an unattended run), use the defaults and say so at the top of your result.
+2. **Do not ask questions first.** Use the defaults in `docs/DEFAULTS.md` and carry on. Do not request permissions beyond reading list-level data. Say at the top of your result that defaults were used.
 3. **Discover.** Follow `docs/DISCOVER.md`. Build an inventory, record how you know each item, list the unseen as "not visible to me".
 4. **Write `private/setup.json`.** Format in `docs/data-format.md`. Scores follow `docs/SCORING.md`. Layout rules are in `docs/SPEC.md`.
 5. **Build.** `python3 build.py private/setup.json -o dist/index.html`. Fix every warning.
 6. **Check.** Run `python3 tools/check_layout.py dist/index.html` if Playwright is installed. If it is not, skip the check and say so. Do not start a preview server, write a launch config or install anything to preview. Open the file directly (`open dist/index.html` on macOS, `xdg-open` on Linux, `start` on Windows) and tell the person to click a card to confirm the wires trace.
-7. **Show and review.** Tell them where the page is. Then ask once: "What looks wrong or missing?" Fix what they say and rebuild.
-8. **Publish.** If the person wants it on AI Studio (Cyera Pages), follow `docs/PUBLISH.md`. Ask first if their answer to question 4 did not say. Never publish without a yes.
+7. **Show and review.** Tell them where the page is. Then ask the one review question in `docs/DEFAULTS.md`. Fix what they say and rebuild.
+8. **Publish.** If the person wants it on AI Studio (Cyera Pages), follow `docs/PUBLISH.md`. Ask who should see it if not already said. Never publish without a yes.
 9. **Offer, do not do.** Offer other hosting (`docs/hosting.md`) and a refresh task (`docs/refresh.md`). Do neither unless asked.
 
 ## Privacy rules
@@ -41,7 +41,7 @@ Max six short bullets: where the page is, what it shows in numbers, what is not 
 - `template/index.template.html`: layout, styles, renderer, behaviour. No content.
 - `build.py`: embeds a data file into the template. Standard library only.
 - `data/example.json`: fictional format example.
-- `docs/QUESTIONS.md`, `DISCOVER.md`, `SCORING.md`, `SPEC.md`, `DECISIONS.md`, `data-format.md`, `hosting.md`, `PUBLISH.md`, `refresh.md`.
+- `docs/DEFAULTS.md`, `DISCOVER.md`, `SCORING.md`, `SPEC.md`, `DECISIONS.md`, `data-format.md`, `hosting.md`, `PUBLISH.md`, `refresh.md`.
 - `skills/setup-explorer/SKILL.md`: the same method as a reusable skill.
 - `tools/check_layout.py`: optional layout smoke test.
 

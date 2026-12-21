@@ -10,7 +10,7 @@ Optional last step. It puts the built page on AI Studio so it has a permanent UR
 ## Decide the settings
 - **Title:** from `meta.title`.
 - **VPN only:** `requires_vpn_explicit=false`. The page describes the person's own tools and holds no customer-environment data. If you read anything from a customer tenant while discovering, set it to `true` instead. If unsure, ask.
-- **Sharing:** from question 4 ("who will see the page").
+- **Sharing:** default is private to the owner. Share only if the person says who.
   - Just you: no `share_with`. The page stays private to the owner.
   - Named people: `share_with` entries of type `user`, email, `viewer`. Confirm each address with the person. Never guess one.
   - Team or company: confirm once before sharing. Remind them the page names their tools and automations.
