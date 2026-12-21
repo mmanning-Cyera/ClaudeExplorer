@@ -24,6 +24,9 @@ Do not score something you cannot see. Leave it unscored and list it under "not 
 ## Panel summary tags
 Count the cards in each class and show them when the panel is collapsed, for example `[["ok","4 active"],["warn","1 watch"]]`.
 
+## Scheduled tasks and agents
+Score from list-level status only: enabled or paused, last run result and time, and 7-day run count. A task that is enabled and whose last run succeeded recently is `ok`. A failed last run is `warn` once and `bad` if repeated or paused. Do not leave a task as `neu` just because you did not open its run history. Do not open it.
+
 ## Defaults
 - Evidence only. No scoring from opinion or from what the person says they intend.
 - "Told by you" items are `neu` unless a tool confirms them.

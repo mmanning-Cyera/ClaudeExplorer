@@ -43,7 +43,7 @@ Keep a running list of anything that probably exists but you cannot see: other d
 Use `docs/SCORING.md`. Default is evidence only.
 
 ## 7. Guard rails
-- Never open a task's or agent's run history, transcript or conversation. Use only the status fields the list tools return (enabled, last run result, time, run count). If a permission prompt asks to read other sessions' conversations, that is a sign you are reading too much: do not ask for it, and mark the card "run detail not read".
+- Never open a task's or agent's run history, transcript or conversation. List-level status is allowed and expected: enabled, last run result (succeeded or failed), last run time, next run time and run count. Use it to score. If a permission prompt asks to read other sessions' conversations, that is a sign you are reading too much: do not ask for it, and mark the card "run detail not read".
 - Names of tools and automations are fine. No customer data, call content, message text, personal data or credentials.
 - Do not count chat use as proof of use or non-use. Idle means "no trace", not "never used".
 - Do not repeat a name or number you have not seen in this session.
